@@ -1,0 +1,62 @@
+body {
+    background-color: #f4f6fa;
+    font-family: Arial, sans-serif;
+}
+
+.main-title {
+    color: #243b64;
+    font-weight: bold;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+}
+
+.card h3 {
+    color: #243b64;
+    font-weight: bold;
+}
+
+.form-control {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    border-color: #4169a1;
+    box-shadow: 0 0 5px rgba(65, 105, 161, 0.3);
+}
+
+.btn {
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.student-item {
+    background-color: #f1f5fb;
+    border-right: 4px solid #4169a1;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.report-item {
+    background-color: #edf8f0;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border-right: 4px solid #198754;
+}
+
+@media (max-width: 576px) {
+    .container {
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+
+    .card {
+        padding: 18px !important;
+    }
+}
